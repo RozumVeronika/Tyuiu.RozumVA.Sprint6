@@ -127,8 +127,6 @@
     <value>291, 17</value>
   </metadata>
   <data name="textBox1.Text" xml:space="preserve">
-    <value>Дан файл InPutFile7V20.csv в котром храниться матрица целочисленных значений. Загрузить файл через openFileDialog в объект dataGridVienIn. Изменить в столбце 4 значения от 0 до 20 на 111. Рещультат вывести в объект dataGridOut. Сохрагить результат в файл.
-
-</value>
+    <value>Дан файл InPutFileTask7V20.csv в котором хранится матрица целочисленных значений. Загрузить файл через openFileDialog в объект dataGridViewIn. Изменить в третьем столбце значения в диапозоне от 1 до 20 на 111. Результат вывести в объект dataGridViewOut. Сохранить результат в файл OutPutFileTask7.csv через saveFileDialog.</value>
   </data>
 </root>
