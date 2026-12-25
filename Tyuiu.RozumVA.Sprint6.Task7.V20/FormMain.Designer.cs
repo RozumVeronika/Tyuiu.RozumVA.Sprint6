@@ -189,7 +189,7 @@
             Margin = new Padding(3, 4, 3, 4);
             MinimumSize = new Size(930, 740);
             Name = "FormMain";
-            Text = "Розум В.А. | Спринт6 | Таск 7 | Вариант20";
+            Text = "Розум В.А. | Спринт 6 | Таск 7 | Вариант 20";
             ((System.ComponentModel.ISupportInitialize)dataIn_DKD).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataOut_DKD).EndInit();
             panel1.ResumeLayout(false);
