@@ -56,27 +56,29 @@
             panel2.Controls.Add(label1);
             panel2.Controls.Add(textBox_Res);
             panel2.Dock = DockStyle.Left;
-            panel2.Location = new Point(0, 90);
+            panel2.Location = new Point(0, 120);
+            panel2.Margin = new Padding(3, 4, 3, 4);
             panel2.Name = "panel2";
-            panel2.Size = new Size(303, 494);
+            panel2.Size = new Size(346, 659);
             panel2.TabIndex = 1;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Times New Roman", 20.25F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            label1.Location = new Point(56, 17);
+            label1.Location = new Point(64, 23);
             label1.Name = "label1";
-            label1.Size = new Size(95, 31);
+            label1.Size = new Size(120, 39);
             label1.TabIndex = 1;
             label1.Text = "Вывод:";
             // 
             // textBox_Res
             // 
-            textBox_Res.Location = new Point(41, 70);
+            textBox_Res.Location = new Point(47, 93);
+            textBox_Res.Margin = new Padding(3, 4, 3, 4);
             textBox_Res.Multiline = true;
             textBox_Res.Name = "textBox_Res";
-            textBox_Res.Size = new Size(198, 386);
+            textBox_Res.Size = new Size(226, 513);
             textBox_Res.TabIndex = 0;
             // 
             // panel3
@@ -84,9 +86,10 @@
             panel3.BackColor = SystemColors.AppWorkspace;
             panel3.Controls.Add(chart_CosX);
             panel3.Dock = DockStyle.Fill;
-            panel3.Location = new Point(303, 90);
+            panel3.Location = new Point(346, 120);
+            panel3.Margin = new Padding(3, 4, 3, 4);
             panel3.Name = "panel3";
-            panel3.Size = new Size(760, 494);
+            panel3.Size = new Size(869, 659);
             panel3.TabIndex = 1;
             // 
             // chart_CosX
@@ -95,7 +98,8 @@
             chart_CosX.ChartAreas.Add(chartArea1);
             legend1.Name = "График функции";
             chart_CosX.Legends.Add(legend1);
-            chart_CosX.Location = new Point(34, 17);
+            chart_CosX.Location = new Point(39, 23);
+            chart_CosX.Margin = new Padding(3, 4, 3, 4);
             chart_CosX.Name = "chart_CosX";
             chart_CosX.Palette = System.Windows.Forms.DataVisualization.Charting.ChartColorPalette.Pastel;
             series1.ChartArea = "ChartArea1";
@@ -103,7 +107,7 @@
             series1.Legend = "График функции";
             series1.Name = "Series1";
             chart_CosX.Series.Add(series1);
-            chart_CosX.Size = new Size(684, 453);
+            chart_CosX.Size = new Size(782, 604);
             chart_CosX.TabIndex = 0;
             chart_CosX.Text = "График функции F(x)";
             chart_CosX.Click += chart_CosX_Click;
@@ -120,8 +124,9 @@
             panel1.Controls.Add(textBox_Start);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(3, 4, 3, 4);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1063, 90);
+            panel1.Size = new Size(1215, 120);
             panel1.TabIndex = 0;
             // 
             // button1
@@ -130,9 +135,10 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Cooper Black", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button1.ForeColor = SystemColors.ControlText;
-            button1.Location = new Point(672, 20);
+            button1.Location = new Point(768, 27);
+            button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(106, 51);
+            button1.Size = new Size(121, 68);
             button1.TabIndex = 21;
             button1.Text = "СОХРАНИТЬ";
             button1.UseVisualStyleBackColor = false;
@@ -144,9 +150,10 @@
             button_Go.FlatStyle = FlatStyle.Flat;
             button_Go.Font = new Font("Cooper Black", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             button_Go.ForeColor = SystemColors.ControlText;
-            button_Go.Location = new Point(540, 20);
+            button_Go.Location = new Point(617, 27);
+            button_Go.Margin = new Padding(3, 4, 3, 4);
             button_Go.Name = "button_Go";
-            button_Go.Size = new Size(106, 51);
+            button_Go.Size = new Size(121, 68);
             button_Go.TabIndex = 20;
             button_Go.Text = "ВЫПОЛНИТЬ";
             button_Go.UseVisualStyleBackColor = false;
@@ -155,9 +162,10 @@
             // button_Spr
             // 
             button_Spr.BackColor = Color.FromArgb(192, 192, 0);
-            button_Spr.Location = new Point(1009, 41);
+            button_Spr.Location = new Point(1153, 55);
+            button_Spr.Margin = new Padding(3, 4, 3, 4);
             button_Spr.Name = "button_Spr";
-            button_Spr.Size = new Size(42, 39);
+            button_Spr.Size = new Size(48, 52);
             button_Spr.TabIndex = 19;
             button_Spr.Text = "?";
             button_Spr.UseVisualStyleBackColor = false;
@@ -167,9 +175,9 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Consolas", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            label2.Location = new Point(282, 44);
+            label2.Location = new Point(322, 59);
             label2.Name = "label2";
-            label2.Size = new Size(120, 22);
+            label2.Size = new Size(155, 28);
             label2.TabIndex = 18;
             label2.Text = "Конец шага:";
             // 
@@ -177,41 +185,44 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Consolas", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            label3.Location = new Point(13, 27);
+            label3.Location = new Point(15, 36);
             label3.Name = "label3";
-            label3.Size = new Size(120, 44);
+            label3.Size = new Size(155, 56);
             label3.TabIndex = 17;
             label3.Text = "Ввод данных\r\nСтарт шага:";
             // 
             // textBox_Stop
             // 
             textBox_Stop.Font = new Font("Consolas", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            textBox_Stop.Location = new Point(408, 36);
+            textBox_Stop.Location = new Point(466, 48);
+            textBox_Stop.Margin = new Padding(3, 4, 3, 4);
             textBox_Stop.Name = "textBox_Stop";
-            textBox_Stop.Size = new Size(100, 30);
+            textBox_Stop.Size = new Size(114, 35);
             textBox_Stop.TabIndex = 16;
             // 
             // textBox_Start
             // 
             textBox_Start.Font = new Font("Consolas", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 204);
-            textBox_Start.Location = new Point(148, 41);
+            textBox_Start.Location = new Point(169, 55);
+            textBox_Start.Margin = new Padding(3, 4, 3, 4);
             textBox_Start.Name = "textBox_Start";
-            textBox_Start.Size = new Size(100, 30);
+            textBox_Start.Size = new Size(114, 35);
             textBox_Start.TabIndex = 15;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.Control;
-            ClientSize = new Size(1063, 584);
+            ClientSize = new Size(1215, 779);
             Controls.Add(panel3);
             Controls.Add(panel2);
             Controls.Add(panel1);
-            MinimumSize = new Size(800, 450);
+            Margin = new Padding(3, 4, 3, 4);
+            MinimumSize = new Size(912, 584);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Спринт 6 | Таск 4 | Вариант 18 | Кокоулин И.В.";
+            Text = "Спринт 6 | Таск 4 | Вариант 18 | Розум В.А.";
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
             panel3.ResumeLayout(false);
